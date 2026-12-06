@@ -212,7 +212,7 @@ start_services(){
     for srv in $services
     do
         if [ -n "$FOXDEN_RELEASES" ]; then
-          tag=`grep $srv $FOXDEN_RELEASES | awk '{print $2}'`
+          tag=`grep ^$srv $FOXDEN_RELEASES | awk '{print $2}'`
           cmd=$FOXDEN_ROOT/releases/$srv/$tag/srv
         else
           cmd=$FOXDEN_ROOT/$srv/srv
