@@ -2,7 +2,7 @@
 set -euo pipefail
 ref=main
 repo=https://github.com/CHESSComputing
-services="Authz MetaData UserMetaData DataDiscovery DataManagement DataBookkeeping Frontend SyncService SpecScansService MLHub DataHub DOIService ELogService CalibrationService ClasseInfoService"
+services="Authz MetaData UserMetaData DataDiscovery DataManagement DataBookkeeping Frontend SyncService SpecScansService MLHub DataHub DOIService ELogService CalibrationService ClasseInfoService VoiceTemplateService"
 for srv in $services
 do
   echo ""

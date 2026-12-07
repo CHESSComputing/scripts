@@ -6,7 +6,7 @@ cd $odir
 export PAGER=""
 
 # processes
-services="FOXDEN Authz MetaData UserMetaData DataDiscovery DataManagement DataBookkeeping Frontend SyncService SpecScansService MLHub DataHub DOIService ELogService CalibrationService ClasseInfoService gotools"
+services="FOXDEN Authz MetaData UserMetaData DataDiscovery DataManagement DataBookkeeping Frontend SyncService SpecScansService MLHub DataHub DOIService ELogService CalibrationService ClasseInfoService VoiceTemplateService gotools"
 for srv in $services
 do
     echo
